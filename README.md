@@ -1,5 +1,5 @@
 # Dự đoán mua khóa học Udemy
-
+# This project is forked and customized for personal study.
 Dự án sử dụng mô hình hồi quy logistic để dự đoán xem một người dùng có mua khóa học trên Udemy hay không, dựa trên thông tin về khóa học.
 
 ---
@@ -110,3 +110,6 @@ Dưới đây là mô tả chi tiết công việc cho từng nhánh chức năn
     * Viết logic cho nút "Dự đoán": Lấy dữ liệu người dùng nhập, xử lý nó, tải mô hình từ file `.pkl` và hiển thị kết quả dự đoán ra màn hình.
     * Tạo một file riêng ở thư mục gốc, ví dụ: `app_ui.py`.
 
+## Credit
+Original project by zanngyn  
+Forked and customized by Tipiii for learning and experimentation.
